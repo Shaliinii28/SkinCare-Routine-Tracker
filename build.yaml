@@ -1,0 +1,7 @@
+targets:
+  $default:
+    builders:
+      hive_generator:hive_generator:
+        options:
+          # Add any specific options here
+        enabled: true
