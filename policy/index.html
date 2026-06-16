@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Skincare Routine Tracker</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #FFF9F0 0%, #FFE5EC 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(255, 180, 196, 0.2);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .header-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #FFB4C4 0%, #E8D4F8 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .header-icon i {
+            font-size: 40px;
+            color: white;
+        }
+        
+        h1 {
+            color: #FFB4C4;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .app-name {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+        
+        .last-updated {
+            color: #999;
+            font-size: 0.9em;
+        }
+        
+        h2 {
+            color: #E8D4F8;
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #FFE5EC;
+            padding-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        h2 i {
+            font-size: 1.2em;
+        }
+        
+        h3 {
+            color: #B8E6D5;
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        h3 i {
+            font-size: 1em;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            color: #555;
+        }
+        
+        li i {
+            margin-right: 8px;
+            color: #B8E6D5;
+        }
+        
+        .highlight {
+            background: #FFF9E6;
+            padding: 20px;
+            border-left: 4px solid #FFB4C4;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .highlight strong {
+            color: #FFB4C4;
+        }
+        
+        .feature-box {
+            background: linear-gradient(135deg, #FFE5EC 0%, #F0E5FF 100%);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 15px 0;
+        }
+        
+        .feature-box h4 {
+            color: #FFB4C4;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .feature-box h4 i {
+            font-size: 1.2em;
+        }
+        
+        /* Contact Form Styles */
+        .contact-form {
+            background: #F5F5F5;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+        
+        .contact-form h3 {
+            color: #FFB4C4;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #555;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .form-group label i {
+            color: #FFB4C4;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #E0E0E0;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #FFB4C4;
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #FFB4C4 0%, #E8D4F8 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 180, 196, 0.3);
+        }
+        
+        .submit-btn i {
+            font-size: 18px;
+        }
+        
+        .success-message {
+            display: none;
+            background: #B8E6D5;
+            color: #2D5F4E;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            text-align: center;
+        }
+        
+        .icon-list {
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .icon-list li {
+            padding-left: 0;
+            margin-bottom: 12px;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            h2 {
+                font-size: 1.5em;
+            }
+            
+            .contact-form {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-icon">
+                <i class="fas fa-shield-halved"></i>
+            </div>
+            <h1>Privacy Policy</h1>
+            <p class="app-name">Skincare Routine Tracker</p>
+            <p class="last-updated">Last Updated: February 4, 2026</p>
+        </div>
+        
+        <div class="highlight">
+            <p><strong>Your Privacy Matters:</strong> Skincare Routine Tracker is designed with your privacy as the top priority. We believe your skincare journey is personal, and your data should belong to you alone.</p>
+        </div>
+
+        <h2><i class="fas fa-mobile-screen"></i> What We Collect</h2>
+        <div class="feature-box">
+            <h4><i class="fas fa-circle-check"></i> Short Answer: Nothing!</h4>
+            <p>Skincare Routine Tracker does <strong>not collect, store, transmit, or share any of your personal information</strong> with us or any third parties.</p>
+        </div>
+
+        <p>All your data remains exclusively on your device:</p>
+        <ul class="icon-list">
+            <li><i class="fas fa-check-circle"></i> Your skincare routines</li>
+            <li><i class="fas fa-check-circle"></i> Product information you add</li>
+            <li><i class="fas fa-check-circle"></i> Skin progress photos</li>
+            <li><i class="fas fa-check-circle"></i> Personal notes and logs</li>
+            <li><i class="fas fa-check-circle"></i> App preferences and settings</li>
+            <li><i class="fas fa-check-circle"></i> Achievements and streak data</li>
+        </ul>
+
+        <h2><i class="fas fa-lock"></i> How Your Data is Protected</h2>
+        
+        <h3><i class="fas fa-database"></i> Local Storage Only</h3>
+        <p>All your information is stored locally on your device using encrypted databases. We do not have servers, databases, or cloud storage that holds your data.</p>
+
+        <h3><i class="fas fa-shield-halved"></i> Military-Grade Encryption</h3>
+        <p>Your data is protected using <strong>AES-256-GCM encryption</strong>, the same standard used by banks and governments. This means:</p>
+        <ul class="icon-list">
+            <li><i class="fas fa-lock"></i> All routine data is encrypted at rest</li>
+            <li><i class="fas fa-lock"></i> All product information is encrypted</li>
+            <li><i class="fas fa-lock"></i> All skin logs and notes are encrypted</li>
+            <li><i class="fas fa-lock"></i> Photos are stored with encrypted filenames in a private app directory</li>
+        </ul>
+
+        <h3><i class="fas fa-key"></i> Secure Key Storage</h3>
+        <p>Encryption keys are stored in your device's secure storage:</p>
+        <ul class="icon-list">
+            <li><i class="fab fa-apple"></i> <strong>iOS:</strong> Apple Keychain (protected by device passcode/biometrics)</li>
+            <li><i class="fab fa-android"></i> <strong>Android:</strong> Android KeyStore (hardware-backed when available)</li>
+        </ul>
+
+        <h3><i class="fas fa-wifi"></i> No Internet Connection Required</h3>
+        <p>The app works 100% offline. We don't transmit your data because we literally can't - there's no network code in the app.</p>
+
+        <h2><i class="fas fa-camera"></i> Photo Privacy</h2>
+        <p>When you take or upload photos for skin tracking:</p>
+        <ul class="icon-list">
+            <li><i class="fas fa-mobile"></i> Photos are stored only on your device</li>
+            <li><i class="fas fa-folder-closed"></i> Photos are stored in the app's private directory (not accessible by other apps)</li>
+            <li><i class="fas fa-fingerprint"></i> Filenames are encrypted using random UUIDs</li>
+            <li><i class="fas fa-location-crosshairs"></i> No EXIF location data is transmitted anywhere</li>
+            <li><i class="fas fa-download"></i> You can optionally save photos to your device gallery if you choose</li>
+        </ul>
+
+        <h2><i class="fas fa-bell"></i> Notifications</h2>
+        <p>If you enable routine reminders:</p>
+        <ul class="icon-list">
+            <li><i class="fas fa-clock"></i> Notifications are scheduled locally on your device</li>
+            <li><i class="fas fa-ban"></i> No notification data is sent to external servers</li>
+            <li><i class="fas fa-toggle-off"></i> You can disable notifications at any time in Settings</li>
+        </ul>
+
+        <h2><i class="fas fa-user-slash"></i> No Account Required</h2>
+        <p>Skincare Routine Tracker does not require:</p>
+        <ul class="icon-list">
+            <li><i class="fas fa-xmark"></i> No email address</li>
+            <li><i class="fas fa-xmark"></i> No phone number</li>
+            <li><i class="fas fa-xmark"></i> No social media login</li>
+            <li><i class="fas fa-xmark"></i> No user accounts or authentication</li>
+        </ul>
+
+        <h2><i class="fas fa-chart-line"></i> No Analytics or Tracking</h2>
+        <p>We respect your privacy completely:</p>
+        <ul class="icon-list">
+            <li><i class="fas fa-xmark"></i> No Google Analytics</li>
+            <li><i class="fas fa-xmark"></i> No Facebook Pixel</li>
+            <li><i class="fas fa-xmark"></i> No crash reporting services</li>
+            <li><i class="fas fa-xmark"></i> No usage tracking</li>
+            <li><i class="fas fa-xmark"></i> No advertising networks</li>
+            <li><i class="fas fa-xmark"></i> No third-party SDKs that collect data</li>
+        </ul>
+
+        <h2><i class="fas fa-trash"></i> Data Deletion</h2>
+        <p>You have complete control over your data:</p>
+        <ul class="icon-list">
+            <li><i class="fas fa-trash-can"></i> Delete individual logs and products within the app</li>
+            <li><i class="fas fa-mobile-screen-button"></i> Uninstalling the app automatically deletes all data from your device</li>
+            <li><i class="fas fa-server"></i> There's no data on our servers to delete (because we don't have servers!)</li>
+        </ul>
+
+        <h2><i class="fas fa-share-nodes"></i> Data Sharing</h2>
+        <div class="feature-box">
+            <h4><i class="fas fa-ban"></i> Who We Share Your Data With: Nobody!</h4>
+            <p>We do not share, sell, rent, or trade your information with anyone. Not with advertisers, not with analytics companies, not with data brokers - with nobody.</p>
+        </div>
+
+        <h2><i class="fas fa-scale-balanced"></i> Your Rights</h2>
+        <p>Since all your data is stored locally on your device, you have complete control:</p>
+        <ul class="icon-list">
+            <li><i class="fas fa-folder-open"></i> <strong>Right to Access:</strong> Access all your data directly in the app</li>
+            <li><i class="fas fa-trash"></i> <strong>Right to Delete:</strong> Delete data anytime or uninstall the app</li>
+            <li><i class="fas fa-file-export"></i> <strong>Right to Export:</strong> Your data is yours - though we don't provide export features as all data stays on your device</li>
+            <li><i class="fas fa-right-left"></i> <strong>Right to Portability:</strong> Your data never leaves your device</li>
+        </ul>
+
+        <h2><i class="fas fa-child"></i> Children's Privacy</h2>
+        <p>Skincare Routine Tracker is suitable for users 13 years and older. We do not knowingly collect information from children under 13. Since we don't collect any data at all, this is automatically complied with.</p>
+
+        <h2><i class="fas fa-globe"></i> International Users</h2>
+        <p>This app complies with major privacy regulations:</p>
+        <ul class="icon-list">
+            <li><i class="fas fa-flag"></i> <strong>GDPR (Europe):</strong> Full compliance - no data collection</li>
+            <li><i class="fas fa-flag"></i> <strong>CCPA (California):</strong> Full compliance - no data sales</li>
+            <li><i class="fas fa-flag"></i> <strong>COPPA (Children):</strong> Full compliance - no child data</li>
+        </ul>
+
+        <h2><i class="fas fa-clipboard-check"></i> Permissions We Request</h2>
+        
+        <h3><i class="fas fa-camera"></i> Camera Permission (Optional)</h3>
+        <p><strong>Why:</strong> To allow you to take progress photos of your skin<br>
+        <strong>When:</strong> Only requested when you tap the camera button<br>
+        <strong>Required:</strong> No - you can use the app without photos</p>
+
+        <h3><i class="fas fa-images"></i> Photo Library Permission (Optional)</h3>
+        <p><strong>Why:</strong> To save your skin progress photos to your gallery<br>
+        <strong>When:</strong> Only when you choose to save a photo<br>
+        <strong>Required:</strong> No - photos stay in the app if you don't save them</p>
+
+        <h3><i class="fas fa-bell"></i> Notifications Permission (Optional)</h3>
+        <p><strong>Why:</strong> To send you routine reminders<br>
+        <strong>When:</strong> Only if you enable reminders in Settings<br>
+        <strong>Required:</strong> No - app works perfectly without notifications</p>
+
+        <h2><i class="fas fa-shield"></i> Security Measures</h2>
+        <p>We implement industry-standard security practices:</p>
+        <ul class="icon-list">
+            <li><i class="fas fa-lock"></i> AES-256-GCM encryption for all stored data</li>
+            <li><i class="fas fa-key"></i> Secure key storage in platform keychains</li>
+            <li><i class="fas fa-network-wired"></i> No network transmission of sensitive data</li>
+            <li><i class="fas fa-code"></i> Regular security audits of the codebase</li>
+            <li><i class="fas fa-hand-paper"></i> Minimal permission requests</li>
+        </ul>
+
+        <h2><i class="fas fa-envelope"></i> Questions & Contact</h2>
+        
+        <div class="contact-form">
+            <h3><i class="fas fa-message"></i> Contact Us</h3>
+            <p style="text-align: center; margin-bottom: 20px; color: #666;">
+                If you have any questions about this privacy policy or our privacy practices, please contact us using the form below:
+            </p>
+            
+            <!-- Netlify Form -->
+            <form name="privacy-contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                <!-- Hidden fields for Netlify -->
+                <input type="hidden" name="form-name" value="privacy-contact">
+                
+                <!-- Honeypot field for spam protection -->
+                <p style="display: none;">
+                    <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+                </p>
+                
+                <div class="form-group">
+                    <label for="name">
+                        <i class="fas fa-user"></i> Your Name
+                    </label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">
+                        <i class="fas fa-envelope"></i> Email Address
+                    </label>
+                    <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">
+                        <i class="fas fa-tag"></i> Subject
+                    </label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Select a topic...</option>
+                        <option value="privacy-question">Privacy Question</option>
+                        <option value="data-deletion">Data Deletion Request</option>
+                        <option value="security-concern">Security Concern</option>
+                        <option value="general-inquiry">General Inquiry</option>
+                        <option value="feature-request">Feature Request</option>
+                        <option value="bug-report">Bug Report</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">
+                        <i class="fas fa-comment"></i> Your Message
+                    </label>
+                    <textarea id="message" name="message" required placeholder="Tell us more about your inquiry..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i>
+                    Send Message
+                </button>
+            </form>
+            
+            <div class="success-message" id="successMessage">
+                <i class="fas fa-check-circle"></i> Thank you! Your message has been sent successfully. We'll get back to you soon.
+            </div>
+        </div>
+
+        <h2><i class="fas fa-heart"></i> Our Promise</h2>
+        <div class="highlight">
+            <p><strong>We Promise:</strong></p>
+            <ul style="margin-left: 20px;">
+                <li><i class="fas fa-check"></i> Your data stays on your device</li>
+                <li><i class="fas fa-check"></i> We never access your information</li>
+                <li><i class="fas fa-check"></i> We never share your data with anyone</li>
+                <li><i class="fas fa-check"></i> We never sell your data</li>
+                <li><i class="fas fa-check"></i> We never track your usage</li>
+                <li><i class="fas fa-check"></i> Your privacy is non-negotiable</li>
+            </ul>
+        </div>
+
+        <p style="text-align: center; margin-top: 40px; color: #999;">
+            <strong>Thank you for trusting Skincare Routine Tracker with your skincare journey!</strong>
+        </p>
+
+        <p style="text-align: center; margin-top: 20px; font-size: 0.9em; color: #999;">
+            © 2026 OneKindSB. All rights reserved.
+        </p>
+    </div>
+
+    <script>
+        // Handle form submission success
+        const form = document.querySelector('form[name="privacy-contact"]');
+        const successMessage = document.getElementById('successMessage');
+        
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                // Netlify handles the actual submission
+                // This just shows the success message after submission
+                setTimeout(function() {
+                    form.style.display = 'none';
+                    successMessage.style.display = 'block';
+                }, 100);
+            });
+        }
+    </script>
+</body>
+</html>
